@@ -1,0 +1,42 @@
+[
+    {
+        "url": "anshlamba03/Adventure-Works-Data-Engineering-Project/main/Data/AdventureWorks_Product_Categories.csv",
+        "file_name": "AdventureWorks_Product_Categories.csv"
+    },
+    {
+        "url": "anshlamba03/Adventure-Works-Data-Engineering-Project/main/Data/AdventureWorks_Calendar.csv",
+        "file_name": "AdventureWorks_Calendar.csv"
+    },
+    {
+        "url": "anshlamba03/Adventure-Works-Data-Engineering-Project/main/Data/AdventureWorks_Customers.csv",
+        "file_name": "AdventureWorks_Customers.csv"
+    },
+    {
+        "url": "anshlamba03/Adventure-Works-Data-Engineering-Project/main/Data/AdventureWorks_Product_Subcategories.csv",
+        "file_name": "AdventureWorks_Product_Subcategories.csv"
+    },
+    {
+        "url": "anshlamba03/Adventure-Works-Data-Engineering-Project/main/Data/AdventureWorks_Products.csv",
+        "file_name": "AdventureWorks_Products.csv"
+    },
+    {
+        "url": "anshlamba03/Adventure-Works-Data-Engineering-Project/main/Data/AdventureWorks_Returns.csv",
+        "file_name": "AdventureWorks_Returns.csv"
+    },
+    {
+        "url": "anshlamba03/Adventure-Works-Data-Engineering-Project/main/Data/AdventureWorks_Sales_2015.csv",
+        "file_name": "AdventureWorks_Sales_2015.csv"
+    },
+    {
+        "url": "anshlamba03/Adventure-Works-Data-Engineering-Project/main/Data/AdventureWorks_Sales_2016.csv",
+        "file_name": "AdventureWorks_Sales_2016.csv"
+    },
+    {
+        "url": "anshlamba03/Adventure-Works-Data-Engineering-Project/main/Data/AdventureWorks_Sales_2017.csv",
+        "file_name": "AdventureWorks_Sales_2017.csv"
+    },
+    {
+        "url": "anshlamba03/Adventure-Works-Data-Engineering-Project/main/Data/AdventureWorks_Territories.csv",
+        "file_name": "AdventureWorks_Territories.csv"
+    }
+]
